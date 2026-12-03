@@ -1,4 +1,7 @@
-# bazzite-freeipa
+> [!IMPORTANT]
+> This repository is no longer maintained.  Go to [Fedora Mojo](https://github.com/personalcyber/fedora-mojo) for my current COSMIC build
+
+# Bazzite with Freeipa
 
 A custom [bootc](https://github.com/bootc-dev/bootc) image layered on [Bazzite](https://github.com/ublue-os/bazzite) (Universal Blue) that ships `freeipa-client` pre-installed. The image is built and published automatically to GHCR via GitHub Actions and is designed to preserve an existing FreeIPA domain join across `bootc` updates.
 
